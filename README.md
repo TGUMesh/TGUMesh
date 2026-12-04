@@ -40,15 +40,10 @@ I build AI systems that have to survive messy, real data. This year that meant t
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h4>🌫️ <a href="https://github.com/TGUMesh/aqipredictorf">AQI Predictor</a></h4>
       SARIMA vs SVM vs LSTM for air-quality forecasting on CPCB data.<br/><br/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>🏛️ <a href="https://github.com/TGUMesh/codf-recr">CIMP</a></h4>
-      Club management portal for VIT's Student Welfare Committee, with role-based access.<br/><br/>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
     </td>
   </tr>
 </table>
