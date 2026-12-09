@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/TGUMesh">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=620&lines=Building+RAG+systems+over+real-world+docs;Turning+plain+English+into+database+queries;Making+batch+jobs+carbon-aware+on+AWS;Class+of+2028+%C2%B7+always+shipping" alt="typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=620&lines=Building+RAG+systems+over+real-world+docs;Class+of+2028+%C2%B7+always+shipping" alt="typing intro" />
   </a>
 </p>
 
