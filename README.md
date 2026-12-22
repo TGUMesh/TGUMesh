@@ -1,18 +1,12 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Umesh%20Shankar&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=AI%20engineer%20%C2%B7%20CS%20%40%20VIT%20Chennai&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Umesh Shankar" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img src="./assets/header-dark.svg" width="100%" alt="Umesh Shankar, AI engineer, CS at VIT Chennai" />
+</picture>
 
-<p align="center">
-  <a href="https://github.com/TGUMesh">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=620&lines=Building+RAG+systems+over+real-world+docs;Class+of+2028+%C2%B7+always+shipping" alt="typing intro" />
-  </a>
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=F0703C&vCenter=true&width=620&height=40&lines=Building+RAG+systems+over+real-world+docs;Class+of+2028+%C2%B7+always+shipping" alt="Building RAG systems over real-world docs" />
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=TGUMesh&label=profile%20views&color=0e7490&style=flat-square" alt="profile views" />
-</p>
-
----
 
 ### whoami
 
@@ -26,42 +20,38 @@ I build AI systems that have to survive messy, real data. This year that meant t
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h4>🌱 GreenShift</h4>
+    <td width="33%" valign="top">
+      <h4>GreenShift</h4>
       Schedules batch jobs for the hours when the grid is cleanest.<br/><br/>
-      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
+      <img src="https://img.shields.io/badge/AWS-2A2320?style=flat-square&logo=amazonwebservices&logoColor=FF8A5C" alt="AWS" />
     </td>
-    <td width="50%" valign="top">
-      <h4>🧭 <a href="https://github.com/TGUMesh/resumeprocess">Cognify Career Navigator</a></h4>
+    <td width="33%" valign="top">
+      <h4><a href="https://github.com/TGUMesh/resumeprocess">Cognify Career Navigator</a></h4>
       Reads a resume, finds skill gaps against real job posts and maps a route to the target role.<br/><br/>
-      <img src="https://img.shields.io/badge/Gemini-1A73E8?style=flat-square&logo=googlegemini&logoColor=white" />
-      <img src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white" />
-      <img src="https://img.shields.io/badge/D3.js-F9A03C?style=flat-square&logo=d3dotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/Gemini-2A2320?style=flat-square&logo=googlegemini&logoColor=FF8A5C" alt="Gemini" />
+      <img src="https://img.shields.io/badge/Neo4j-2A2320?style=flat-square&logo=neo4j&logoColor=FF8A5C" alt="Neo4j" />
+      <img src="https://img.shields.io/badge/D3.js-2A2320?style=flat-square&logo=d3dotjs&logoColor=FF8A5C" alt="D3.js" />
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h4>🌫️ <a href="https://github.com/TGUMesh/aqipredictorf">AQI Predictor</a></h4>
+    <td width="33%" valign="top">
+      <h4><a href="https://github.com/TGUMesh/aqipredictorf">AQI Predictor</a></h4>
       SARIMA vs SVM vs LSTM for air-quality forecasting on CPCB data.<br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/Python-2A2320?style=flat-square&logo=python&logoColor=FF8A5C" alt="Python" />
     </td>
   </tr>
 </table>
 
 ### Stack
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,ts,js,react,vite,fastapi,aws,html,css,git&perline=10" alt="stack" />
-  </a>
+<p>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,ts,js,react,vite,fastapi,aws,html,css,git&perline=10" alt="Python, TypeScript, JavaScript, React, Vite, FastAPI, AWS, HTML, CSS, Git" /></a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/RAG-0F172A?style=flat-square&logoColor=white" />
-  <img src="https://img.shields.io/badge/Llama%203.3-0467DF?style=flat-square&logo=meta&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gemini-1A73E8?style=flat-square&logo=googlegemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white" />
-  <img src="https://img.shields.io/badge/OCI%20GenAI-Certified%20Professional-C74634?style=flat-square&logo=oracle&logoColor=white" />
+<p>
+  <img src="https://img.shields.io/badge/RAG-2A2320?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/Llama%203.3-2A2320?style=flat-square&logo=meta&logoColor=FF8A5C" alt="Llama%203.3" />
+  <img src="https://img.shields.io/badge/Gemini-2A2320?style=flat-square&logo=googlegemini&logoColor=FF8A5C" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Neo4j-2A2320?style=flat-square&logo=neo4j&logoColor=FF8A5C" alt="Neo4j" />
+  <img src="https://img.shields.io/badge/OCI%20GenAI%20Certified%20Professional-2A2320?style=flat-square" alt="OCI%20GenAI%20Certified%20Professional" />
 </p>
 
 ### Activity
@@ -72,7 +62,7 @@ I build AI systems that have to survive messy, real data. This year that meant t
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=TGUMesh&background=0D1117&border=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&hide_border=true" alt="streak" />
+  <img src="https://streak-stats.demolab.com?user=TGUMesh&background=0D1117&border=0D1117&ring=FF7A45&fire=FF7A45&currStreakLabel=FF7A45&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&hide_border=true" alt="streak" />
 </p>
 
 <picture>
@@ -81,4 +71,10 @@ I build AI systems that have to survive messy, real data. This year that meant t
   <img alt="contribution snake" src="./profile/snake.svg" />
 </picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=110&section=footer" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img src="./assets/footer-dark.svg" width="100%" alt="" />
+</picture>
+
+<p align="center"><img src="https://komarev.com/ghpvc/?username=TGUMesh&label=profile%20views&color=C2501F&style=flat-square" alt="profile views" /></p>
